@@ -4,6 +4,10 @@
     <loc>https://seosan-info.github.io/seoul-dongjak/</loc>
   </url>
   <url>
+    <loc>https://seosan-info.github.io/seoul-dongjak/special.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://seosan-info.github.io/seoul-dongjak/guide/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -74,9 +78,5 @@
   <url>
     <loc>https://seosan-info.github.io/seoul-dongjak/guide/dong/dongjak-dong/</loc>
     <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://seosan-info.github.io/seoul-dongjak/special.html</loc>
-    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
