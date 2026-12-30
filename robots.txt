@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/seoul-dongjak/sitemap.xml
+Sitemap: https://today-local.com/seoul-dongjak/sitemap.xml
